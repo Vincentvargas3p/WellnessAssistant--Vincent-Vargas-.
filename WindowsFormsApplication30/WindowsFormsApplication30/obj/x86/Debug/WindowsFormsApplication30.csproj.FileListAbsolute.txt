@@ -1,0 +1,15 @@
+c:\users\user\documents\visual studio 2010\Projects\WindowsFormsApplication30\WindowsFormsApplication30\bin\Debug\WindowsFormsApplication30.exe
+c:\users\user\documents\visual studio 2010\Projects\WindowsFormsApplication30\WindowsFormsApplication30\bin\Debug\WindowsFormsApplication30.pdb
+c:\users\user\documents\visual studio 2010\Projects\WindowsFormsApplication30\WindowsFormsApplication30\obj\x86\Debug\ResolveAssemblyReference.cache
+c:\users\user\documents\visual studio 2010\Projects\WindowsFormsApplication30\WindowsFormsApplication30\obj\x86\Debug\WindowsFormsApplication30.Form1.resources
+c:\users\user\documents\visual studio 2010\Projects\WindowsFormsApplication30\WindowsFormsApplication30\obj\x86\Debug\WindowsFormsApplication30.Properties.Resources.resources
+c:\users\user\documents\visual studio 2010\Projects\WindowsFormsApplication30\WindowsFormsApplication30\obj\x86\Debug\GenerateResource.read.1.tlog
+c:\users\user\documents\visual studio 2010\Projects\WindowsFormsApplication30\WindowsFormsApplication30\obj\x86\Debug\GenerateResource.write.1.tlog
+c:\users\user\documents\visual studio 2010\Projects\WindowsFormsApplication30\WindowsFormsApplication30\obj\x86\Debug\WindowsFormsApplication30.exe
+c:\users\user\documents\visual studio 2010\Projects\WindowsFormsApplication30\WindowsFormsApplication30\obj\x86\Debug\WindowsFormsApplication30.pdb
+c:\users\user\documents\visual studio 2010\Projects\WindowsFormsApplication30\WindowsFormsApplication30\obj\x86\Debug\AffirmationApp.Form1.resources
+c:\users\user\documents\visual studio 2010\Projects\WindowsFormsApplication30\WindowsFormsApplication30\obj\x86\Debug\PersonalWellnessApp.Form1.resources
+c:\users\user\documents\visual studio 2010\Projects\WindowsFormsApplication30\WindowsFormsApplication30\obj\x86\Debug\PersonalWellnessApp.Form2.resources
+c:\users\user\documents\visual studio 2010\Projects\WindowsFormsApplication30\WindowsFormsApplication30\obj\x86\Debug\AffirmationApp.Form2.resources
+C:\Users\User\Documents\Visual Studio 2010\Projects\WindowsFormsApplication30\WindowsFormsApplication30\obj\x86\Debug\WindowsFormApplication12.Form1.resources
+C:\Users\User\Documents\Visual Studio 2010\Projects\WindowsFormsApplication30\WindowsFormsApplication30\obj\x86\Debug\MoodApp.Form2.resources
